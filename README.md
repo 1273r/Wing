@@ -1,6 +1,6 @@
 # Aether Wings
 
-A client-side Fabric cosmetic mod for Minecraft 26.2 that adds articulated, animated wings to your own player model.
+A client-side Fabric cosmetic mod for Minecraft 26.2 that adds broad, layered, articulated feather wings to your own player model.
 
 ## Features
 - Independently animated left and right wings with layered feather segments.
