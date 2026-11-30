@@ -93,8 +93,8 @@ public final class WingsModel extends EntityModel<AvatarRenderState> {
             flap *= 0.28F;
         }
 
-        leftWing.zRot = -open + flap;
-        rightWing.zRot = open - flap;
+        leftWing.zRot = open - flap;
+        rightWing.zRot = -open + flap;
         leftWing.xRot = -0.10F + Mth.sin(time * 0.075F) * 0.025F;
         rightWing.xRot = -0.10F - Mth.sin(time * 0.075F) * 0.025F;
         leftWing.yRot = -0.08F;
@@ -114,7 +114,7 @@ public final class WingsModel extends EntityModel<AvatarRenderState> {
         for (int i = 0; i < feathers.length; i++) {
             float phase = time * 0.23F + i * 0.72F + side * 0.4F;
             float flutter = Mth.sin(phase) * (0.012F + movement * 0.035F);
-            feathers[i].zRot = side * (0.075F - i * 0.012F) + flutter;
+            feathers[i].zRot = -side * (0.075F - i * 0.012F) + flutter;
             feathers[i].xRot = Mth.sin(phase * 0.8F) * 0.025F;
             tips[i].zRot = side * -0.035F
                     + Mth.sin(phase + 0.8F) * (0.025F + movement * 0.04F);
