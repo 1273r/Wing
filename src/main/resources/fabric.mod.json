@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aether_wings",
+  "version": "${version}",
+  "name": "Aether Wings",
+  "description": "Client-side cosmetic wings with independently animated feather segments.",
+  "authors": ["1273r"],
+  "contact": {
+    "sources": "https://github.com/1273r/Wing"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.aetherwings.AetherWingsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
