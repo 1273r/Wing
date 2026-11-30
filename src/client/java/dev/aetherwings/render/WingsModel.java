@@ -56,7 +56,7 @@ public final class WingsModel extends EntityModel<AvatarRenderState> {
         PartDefinition root = mesh.getRoot();
         createWing(root, "left_wing", -1);
         createWing(root, "right_wing", 1);
-        return LayerDefinition.create(mesh, 128, 64);
+        return LayerDefinition.create(mesh, 128, 80);
     }
 
     private static void createWing(PartDefinition root, String name, int side) {
@@ -86,8 +86,9 @@ public final class WingsModel extends EntityModel<AvatarRenderState> {
 
         // Shorter overlapping coverts give the wing a rounded shoulder and layered body.
         for (int i = 0; i < COVERT_ANGLES.length; i++) {
-            int u = (i % 4) * 32;
-            int v = 48;
+            int tileIndex = PRIMARY_ANGLES.length + i;
+            int u = (tileIndex % 4) * 32;
+            int v = (tileIndex / 4) * 16;
             float length = COVERT_LENGTHS[i];
             float y = -3.2F + i * 0.92F;
 
